@@ -1,0 +1,132 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background:  #FFF7EB;;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 100%;
+    padding: 20px;
+}
+
+.card {
+    max-width: 550px;
+    margin: auto;
+    padding: 55px 40px;
+    text-align: center;
+    background:  #333333;
+    border: 1px solid #444444;
+    border-radius: 22px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+h1 {
+    color: #ffffff;
+    font-size:3.5rem;
+    margin: 22px 0 15px;
+}
+h2{
+    font-size:2.5rem;
+    color: #ffffff;
+}
+
+p {
+    color: #EAEAEA;
+    font-size: 30px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+button {
+    background:  #79502D;;
+    color: #ffffff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+button:hover {
+    background: #FFFFFF;
+    color: #333333;
+    border-color: #FFFFFF;
+    transform: translateY(-3px);
+}
+
+h3 {
+    color: #D6A66F;
+    font-size: 2rem;
+    margin-top: 28px;
+}
+
+/*Greeting section*/
+.greeting-card{
+    margin-top: 35px;
+    padding-top:25px ;
+    border-top:1px solid #555555 ;
+}
+.greeting-card h2 {
+    color: #FFFFFF;
+    margin-bottom: 10px;
+    font-size:2.5rem;
+}
+
+.greeting-card p {
+    margin-bottom: 18px;
+}
+
+
+/*calculate section*/
+.calculator{
+    margin-top: 35px;
+    padding-top: 25px;
+    border-top: 1px solid #555555;
+}
+
+.calculator h2{
+    font-size: 3rem;
+    color: #ffffff;
+    margin-bottom: 10px;
+}
+
+.calculator input {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    margin: 12px 0;
+    border: 1px solid #777777;
+    border-radius: 8px;
+    background: #444444;
+    color: hsl(0, 0%, 100%);
+    font-size: 1.5rem;
+    outline: none;
+}
+.calculator input::placeholder{
+    color: #cccccc;
+
+}
+
+.calculator button{
+    margin-top: 10px;
+}
+.calculator-section h3 {
+    color: #FFFFFF;
+    margin-top: 22px;
+    font-size: 18px;
+}
+
+
